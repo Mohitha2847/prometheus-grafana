@@ -18,7 +18,8 @@ Grafana was used to visualize metrics such as CPU usage, Memory usage, Disk usag
 ### Assets
 
 - grafana-dashboard.png
-- prometheus-pods.png
+- prometheus.png
+- CPU-graph.png
 
 ---
 
